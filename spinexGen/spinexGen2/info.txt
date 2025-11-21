@@ -1,0 +1,1 @@
+open a url if certain date, ads working, no way to remove them

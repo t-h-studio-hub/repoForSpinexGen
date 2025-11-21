@@ -1,0 +1,3 @@
+the app is working in one tab
+rotation will reload the page
+sing in pop up window cant be closed

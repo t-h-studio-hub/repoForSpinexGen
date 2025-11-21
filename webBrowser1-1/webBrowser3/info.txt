@@ -1,0 +1,1 @@
+added starting page showing a loading bar, automatic click on both sign in button and run button

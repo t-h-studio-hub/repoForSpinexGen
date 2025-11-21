@@ -1,0 +1,20 @@
+v1/ the app is working in one tab, rotation will reload the page, sing in pop up window cant be closed
+
+v2/ opens colab, added automatic button click for sign in
+
+v3/ added starting page showing a loading bar, automatic click on both sign in button and run button
+
+v4/ working download and upload button, prevent screen from going dark, prevent rotation, prevent screenshots
+
+v5/ working rewarded ads and banner + purchase button to remove ads + after ads are removed the button is hidden
+
+v6/ nothing added, just optimized to stop loading ads if the remove ads where purchased, and stop the timer from running (those two where running in the background only for the session where the purchase hapened and not future session)
+
+v7/ changed the loading bar to a sliding image, removed the fixed 20sec loading screen; now the screen will dessapear whenever the sign in button is clicked.
+
+v8/ changed the ad timer to show a popup instead of a direct ad (this was causing a violation)
+
+
+
+
+
